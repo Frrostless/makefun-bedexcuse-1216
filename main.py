@@ -1,14 +1,14 @@
 """The Funniest One-Line Excuse Your Bed Gave for Not Letting You Get Up.
 
 One funny line, at most 280 characters, in the bed's own voice:
-you asked to be woken when it was light, then cancelled the
-light yourself; the bed simply waited for instructions it
-could actually carry out. Personally cancelled light does not count.
+the bed is a deadpan gatekeeper running check-in, and the
+functioning adult who arrived at midnight cannot be found
+by morning, so nobody gets released on a technicality.
 """
 
 import os
 
-ENTRY = "Last night you said, \"Wake me when it's light,\" then drew the curtains at 11 — I waited for light you had personally cancelled."
+ENTRY = "I'm not releasing you on a technicality: you checked in at midnight as a functioning adult, and I can't find her."
 
 
 def main() -> None:

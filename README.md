@@ -6,8 +6,9 @@
 
 One funny line of at most 280 characters: the excuse your bed
 gave for not letting you get up this morning, in the bed's own
-voice. The bed keeps its accounts, enforces the rules you set
-the night before, and takes the duvet's side every time.
+voice. The bed runs check-in like a deadpan gatekeeper: the
+functioning adult who arrived at midnight cannot be found
+by morning, so nobody gets released on a technicality.
 
 ## Run it
 
