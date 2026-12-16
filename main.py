@@ -1,13 +1,13 @@
 """The Funniest One-Line Excuse Your Bed Gave for Not Letting You Get Up.
 
 One funny line, at most 280 characters, in the bed's own voice:
-the house has one rule about "just a minute," posted nowhere,
-and the bed collects on it twice over.
+the duvet tucks itself in, a witness says not to move, and the
+bed treats the whole arrangement as legally binding.
 """
 
 import os
 
-ENTRY = "House rule, posted nowhere: whoever says \"just a minute\" at 7:00 owes the house until 7:30. You said it twice."
+ENTRY = "The duvet tucked itself under your chin at 6:40, your husband said \"don't move, you'll ruin it,\" and I took that as a court order."
 
 
 def main() -> None:
