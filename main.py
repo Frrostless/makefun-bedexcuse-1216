@@ -1,14 +1,15 @@
 """The Funniest One-Line Excuse Your Bed Gave for Not Letting You Get Up.
 
-One funny line, at most 280 characters, in the bed's own voice:
-the bed is a deadpan gatekeeper running check-in, and the
-functioning adult who arrived at midnight cannot be found
-by morning, so nobody gets released on a technicality.
+Final-window version, in the bed's own voice: checkout at noon,
+prepaid with bad decisions, blanket has filed for custody of your legs.
 """
 
 import os
 
-ENTRY = "I'm not releasing you on a technicality: you checked in at midnight as a functioning adult, and I can't find her."
+ENTRY = (
+    "Checkout is at noon, you prepaid with yesterday's bad decisions, "
+    "and the blanket has already filed for custody of your legs."
+)
 
 
 def main() -> None:
