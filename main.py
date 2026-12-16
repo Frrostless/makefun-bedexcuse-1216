@@ -1,13 +1,13 @@
 """The Funniest One-Line Excuse Your Bed Gave for Not Letting You Get Up.
 
 One funny line, at most 280 characters, in the bed's own voice:
-the bed keeps its accounts and does not release a guest who
-underpays the night, and calls five hours out of eight close enough.
+the bed knows what the roommate's twenty minutes really means,
+and keeps its guest for the honest duration.
 """
 
 import os
 
-ENTRY = "Eight hours promised, five delivered: I don't release a guest who pays 62% of the bill and calls it \"close enough.\""
+ENTRY = "Your roommate knocked and said, \"Bathroom's free in twenty,\" so I kept you twenty-one — I know his twenty means thirty."
 
 
 def main() -> None:
