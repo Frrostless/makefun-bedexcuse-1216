@@ -1,13 +1,14 @@
 """The Funniest One-Line Excuse Your Bed Gave for Not Letting You Get Up.
 
 One funny line, at most 280 characters, in the bed's own voice:
-the duvet tucks itself in, a witness says not to move, and the
-bed treats the whole arrangement as legally binding.
+you asked to be woken when it was light, then cancelled the
+light yourself; the bed simply waited for instructions it
+could actually carry out. Personally cancelled light does not count.
 """
 
 import os
 
-ENTRY = "The duvet tucked itself under your chin at 6:40, your husband said \"don't move, you'll ruin it,\" and I took that as a court order."
+ENTRY = "Last night you said, \"Wake me when it's light,\" then drew the curtains at 11 — I waited for light you had personally cancelled."
 
 
 def main() -> None:
