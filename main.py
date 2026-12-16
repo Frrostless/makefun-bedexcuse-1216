@@ -1,13 +1,13 @@
 """The Funniest One-Line Excuse Your Bed Gave for Not Letting You Get Up.
 
 One funny line, at most 280 characters, in the bed's own voice:
-the bed knows what the roommate's twenty minutes really means,
-and keeps its guest for the honest duration.
+the house has one rule about "just a minute," posted nowhere,
+and the bed collects on it twice over.
 """
 
 import os
 
-ENTRY = "Your roommate knocked and said, \"Bathroom's free in twenty,\" so I kept you twenty-one — I know his twenty means thirty."
+ENTRY = "House rule, posted nowhere: whoever says \"just a minute\" at 7:00 owes the house until 7:30. You said it twice."
 
 
 def main() -> None:
